@@ -1,0 +1,11 @@
+City,Product,Sales,Units,Channel
+Hyderabad,Laptop,54000,1,Online
+Chennai,Mouse,1800,3,Store
+Hyderabad,Mouse,1200,2,Store
+Pune,Keyboard,4500,3,Online
+Chennai,Laptop,52000,1,Online
+Pune,Mouse,600,1,
+Hyderabad,Keyboard,3000,2,Online
+Mumbai,Laptop,98000,2,Store
+Mumbai,Keyboard,1500,1,Store
+Chennai,Keyboard,3000,2,Online

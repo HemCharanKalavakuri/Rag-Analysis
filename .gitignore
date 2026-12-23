@@ -1,0 +1,12 @@
+.env
+.venv/
+.runtime/
+__pycache__/
+.streamlit/secrets.toml
+
+release/
+github-ready/
+*.zip
+*.pyc
+.pytest_cache/
+
