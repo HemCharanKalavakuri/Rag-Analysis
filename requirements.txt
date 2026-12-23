@@ -5,3 +5,4 @@ plotly==7.2.0
 scikit-learn==1.8.0
 python-dotenv==1.2.2
 requests==2.34.2
+setuptools>=70
